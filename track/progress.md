@@ -8,7 +8,7 @@ Track daily learning progress, wins, and blockers here.
 
 | Day | Date | Topics Covered | Status | Notes |
 |-----|------|----------------|--------|-------|
-| 01  |      |                | ⬜ Pending | |
+| 01  |   1-12-26   |  Nested looping   | ✅ Done | |
 | 02  |      |                | ⬜ Pending | |
 | 03  |      |                | ⬜ Pending | |
 | 04  |      |                | ⬜ Pending | |
